@@ -1,0 +1,4 @@
+import { addons } from "../../lib/site";
+import WhatsAppButton from "../../components/WhatsAppButton";
+export const metadata={title:"Business Services"};
+export default function Services(){return <><section className="page-hero"><div className="container narrow"><div className="kicker">Beyond formation</div><h1>Build the infrastructure around your business.</h1><p>Use NextOra for add-ons and technical work after your LLC is formed.</p></div></section><section className="section"><div className="container"><div className="service-grid">{addons.map((x)=><div className="card service-card" key={x}><span>+</span><h3>{x}</h3><p>Available as a paid add-on or custom quote depending on scope and third-party costs.</p></div>)}</div><div className="center"><WhatsAppButton label="Discuss my setup" /></div></div></section></>}
